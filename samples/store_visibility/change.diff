@@ -1,0 +1,10 @@
+diff --git a/section01/visibility.py b/section01/visibility.py
+--- a/section01/visibility.py
++++ b/section01/visibility.py
+@@ -1,5 +1,5 @@
+ def is_store_visible(distance_m : int) -> bool:
+-    if distance_m < 500:
++    if distance_m <= 500:
+         return True
+     else:
+         return False
